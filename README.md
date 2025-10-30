@@ -4,15 +4,14 @@ Be sure to set your environment variables in .env.example and rename it to .env 
 
 Included a list of "all" (maybe some are missing) available subreddits.
 
-# Create postgresql database and enable vector extension
-# Tables will be created automatically when running main.py
+### Create postgresql database and enable vector extension, tables will be created automatically when running main.py
 psql -U postgres -c "CREATE EXTENSION IF NOT EXISTS vector;"
 
-# Install dependencies
+### Install dependencies
 pip install -r requirements.txt
 
-# Run the script for scraping
+### Run the script for scraping
 python main.py
 
-# Run the script for analysis
+### Run the script for analysis
 python analyze.py
