@@ -1,0 +1,7 @@
+[project]
+name = "reddit-analysis"
+version = "0.1.0"
+description = "Anayze Reddit posts and comments using Python"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["requests", "numpy", "peewee", "pgvector"]

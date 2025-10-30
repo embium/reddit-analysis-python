@@ -1,0 +1,15 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+REDDIT_CLIENT_ID = os.environ["REDDIT_CLIENT_ID"]
+REDDIT_CLIENT_SECRET = os.environ["REDDIT_CLIENT_SECRET"]
+REDDIT_USERNAME = os.environ["REDDIT_USERNAME"]
+REDDIT_PASSWORD = os.environ["REDDIT_PASSWORD"]
+SUBREDDITS_FILE = os.environ["SUBREDDITS_FILE"]
+SCRAPE_LIMIT = int(os.environ.get("SCRAPE_LIMIT", "20"))
+OPENROUTER_API_KEY = os.environ["OPENROUTER_API_KEY"]
+OPENROUTER_MODEL = os.environ["OPENROUTER_MODEL"]
+HUGGINGFACE_TOKEN = os.environ["HUGGINGFACE_TOKEN"]
+HUGGINGFACE_MODEL = os.environ["HUGGINGFACE_MODEL"]
